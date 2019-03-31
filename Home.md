@@ -23,6 +23,14 @@ Como nos podemos dar cuenta la utilidad de este tablero no necesariamente son la
 ![](https://github.com/anamaria1299/GBoard/blob/master/DataBaseModel.PNG) 
 
 #### Modelo de componentes
-
+![](https://github.com/anamaria1299/GBoard/blob/master/Components.PNG)
 
 #### Modelo de clases
+
+#### Modelo de despliegue
+
+## Despliegue
+
+[![Deploy to Heroku](https://www.herokucdn.com/deploy/button.png)](https://g-board.herokuapp.com/)
+
+[g-board.herokuapp.com](https://g-board.herokuapp.com/)
