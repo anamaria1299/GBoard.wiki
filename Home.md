@@ -25,8 +25,6 @@ Como nos podemos dar cuenta la utilidad de este tablero no necesariamente son la
 #### Modelo de componentes
 ![](https://github.com/anamaria1299/GBoard/blob/master/Components.PNG)
 
-#### Modelo de clases
-
 #### Modelo de despliegue
 
 ## Despliegue
