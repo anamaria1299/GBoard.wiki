@@ -1,4 +1,7 @@
+
+***
 # Escenarios de calidad
+***
 ## Funcionalidad
 ### _Idoneidad para el tablero_
 * Fuente: Navegador
@@ -13,7 +16,7 @@
 * Entorno: Un usuario no autenticado intenta iniciar sesión dentro de la aplicación.
 * Respuesta: Se genera un mensaje de acuerdo con la respuesta del servidor.
 * Métrica de respuesta:Tiempo en el que se recibe el mensaje y es presentado al usuario.
-
+***
 ## Usabilidad
 ### _Facilidad de aprendizaje_
 * Fuente: Usuario 
@@ -27,7 +30,7 @@
 * Entorno: Aplicación finalizada
 * Respuesta: La aplicación presentará un diseño simple y atractivo para el usuario
 * Métrica de respuesta: La aplicación debe ser agradable para el usuari
-
+***
 ## Portabilidad
 ### _Adaptabilidad_
 * Fuente: Equipo electrónico
