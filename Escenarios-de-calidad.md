@@ -4,7 +4,7 @@
 ***
 ## Funcionalidad
 ### _Idoneidad para el tablero_
-* Fuente: Navegador
+* Fuente: Usuario
 * Estímulo: Realizar una acción sobre el tablero
 * Entorno: Existirán varios usuarios a la vez realizando modificaciones en el tablero y visualizandolas.
 * Respuesta: La acción realizada se refleja en todos los usuarios que están conectados a una misma sala.
