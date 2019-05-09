@@ -23,6 +23,13 @@
 * Entorno: Un usuario no registrado intenta registrarse dentro de la aplicación.
 * Respuesta: Se da acceso a la pagina principal con la cuenta creada y el usuario autenticado.
 * Métrica de respuesta:Tiempo en el que se recibe el mensaje y es presentado al usuario máximo 1,5s.
+
+### _Idoneidad para cerrar de sesión_
+* Fuente: Usuario
+* Estímulo: Enviar la petición de cerrar sesión de una cuenta por medio del botón Cerrar Sesión del formulario.
+* Entorno: Un usuario autenticado intenta cerra su sesión dentro de la aplicación.
+* Respuesta: Se da acceso a la pagina principal de la aplicación sin ninguna cuenta iniciada.
+* Métrica de respuesta:Tiempo en el que se recibe el mensaje y es presentado al usuario máximo 1,5s.
 ***
 
 ## Usabilidad
