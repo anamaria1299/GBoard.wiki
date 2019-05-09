@@ -7,8 +7,8 @@
 * Fuente: Navegador
 * Estímulo: Realizar una acción sobre el tablero
 * Entorno: Existirán varios usuarios a la vez realizando modificaciones en el tablero y visualizandolas.
-* Respuesta: La acción realizada se refleja en todos los usuarios que están conectados a la sala.
-* Métrica de respuesta: Tiempo en el que se carga el tablero.
+* Respuesta: La acción realizada se refleja en todos los usuarios que están conectados a una misma sala.
+* Métrica de respuesta: Tiempo máximo de 3s en el que se carga el tablero.
 
 ### _Idoneidad para el inicio de sesión_
 * Fuente: Navegador
