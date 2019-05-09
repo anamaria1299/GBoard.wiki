@@ -11,11 +11,11 @@
 * Métrica de respuesta: Tiempo máximo de 3s en el que se carga el tablero.
 
 ### _Idoneidad para el inicio de sesión_
-* Fuente: Navegador
+* Fuente: Usuario
 * Estímulo: Enviar la información del inicio de  sesión por medio del botón enviar del formulario.
 * Entorno: Un usuario no autenticado intenta iniciar sesión dentro de la aplicación.
 * Respuesta: Se genera un mensaje de acuerdo con la respuesta del servidor.
-* Métrica de respuesta:Tiempo en el que se recibe el mensaje y es presentado al usuario.
+* Métrica de respuesta:Tiempo en el que se recibe el mensaje y es presentado al usuario máximo 1,5s.
 ***
 ## Usabilidad
 ### _Facilidad de aprendizaje_
