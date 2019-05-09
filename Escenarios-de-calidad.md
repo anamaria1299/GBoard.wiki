@@ -33,9 +33,16 @@
 
 ### _Idoneidad para la búsqueda de una sala_
 * Fuente: Usuario
-* Estímulo: Enviar el nombre de la sala por medio del boton buscar de la pagina de busqueda.
+* Estímulo: Enviar el nombre de la sala por medio del botón buscar de la pagina de búsqueda.
 * Entorno: Un usuario autenticado, busca una sala ya creada para acceder a esta.
 * Respuesta: Se da acceso a la pagina de la sala a la cual no se ha asociado.
+* Métrica de respuesta:Tiempo en el que se recibe el mensaje y es presentado al usuario máximo 1,5s.
+
+### _Idoneidad para la creación de una sala_
+* Fuente: Usuario
+* Estímulo: Enviar el nombre de la sala a crear por medio del botón crear de la pagina de búsqueda.
+* Entorno: Un usuario autenticado, crea una sala no existente en base a su nombre.
+* Respuesta: Se genera la sala la cual solicito el usuario.
 * Métrica de respuesta:Tiempo en el que se recibe el mensaje y es presentado al usuario máximo 1,5s.
 ***
 ## Seguridad
