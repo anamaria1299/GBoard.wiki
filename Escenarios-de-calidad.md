@@ -3,11 +3,25 @@
 # Escenarios de calidad
 ***
 ## Funcionalidad
-### _Idoneidad para el tablero_
+### _Idoneidad para lineas del tablero_
 * Fuente: Usuario
-* Estímulo: Realizar una acción sobre el tablero
+* Estímulo: Realizar una linea sobre el tablero
 * Entorno: Existirán varios usuarios a la vez realizando modificaciones en el tablero y visualizandolas.
 * Respuesta: La acción realizada se refleja en todos los usuarios que están conectados a una misma sala.
+* Métrica de respuesta: Tiempo máximo de 1s en el que se carga el tablero.
+
+### _Idoneidad para figuras del tablero_
+* Fuente: Usuario
+* Estímulo: Realizar una figura sobre el tablero
+* Entorno: Existirán varios usuarios a la vez realizando modificaciones en el tablero y visualizandolas.
+* Respuesta: La figura realizada se refleja en todos los usuarios que están conectados a una misma sala.
+* Métrica de respuesta: Tiempo máximo de 1s en el que se carga el tablero.
+
+### _Idoneidad para cargar un tablero_
+* Fuente: Usuario
+* Estímulo: Cargar un archivo del tablero
+* Entorno: Existirán varios usuarios a la vez realizando modificaciones en el tablero y visualizandolas.
+* Respuesta: El tablero cargadó se refleja en todos los usuarios que están conectados a una misma sala.
 * Métrica de respuesta: Tiempo máximo de 1s en el que se carga el tablero.
 
 ### _Idoneidad para el inicio de sesión_
