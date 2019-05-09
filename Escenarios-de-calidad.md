@@ -33,9 +33,9 @@
 
 ### _Idoneidad para la búsqueda de una sala_
 * Fuente: Usuario
-* Estímulo: Enviar la información de una nueva cuenta por medio del botón enviar del formulario.
-* Entorno: Un usuario no registrado intenta registrarse dentro de la aplicación.
-* Respuesta: Se da acceso a la pagina principal con la cuenta creada y el usuario autenticado.
+* Estímulo: Enviar el nombre de la sala por medio del boton buscar de la pagina de busqueda.
+* Entorno: Un usuario autenticado, busca una sala ya creada para acceder a esta.
+* Respuesta: Se da acceso a la pagina de la sala a la cual no se ha asociado.
 * Métrica de respuesta:Tiempo en el que se recibe el mensaje y es presentado al usuario máximo 1,5s.
 ***
 ## Seguridad
