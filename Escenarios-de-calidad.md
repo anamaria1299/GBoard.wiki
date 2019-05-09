@@ -30,6 +30,13 @@
 * Entorno: Un usuario autenticado intenta cerra su sesión dentro de la aplicación.
 * Respuesta: Se da acceso a la pagina principal de la aplicación sin ninguna cuenta iniciada.
 * Métrica de respuesta:Tiempo en el que se recibe el mensaje y es presentado al usuario máximo 1,5s.
+
+### _Idoneidad para la búsqueda de una sala_
+* Fuente: Usuario
+* Estímulo: Enviar la información de una nueva cuenta por medio del botón enviar del formulario.
+* Entorno: Un usuario no registrado intenta registrarse dentro de la aplicación.
+* Respuesta: Se da acceso a la pagina principal con la cuenta creada y el usuario autenticado.
+* Métrica de respuesta:Tiempo en el que se recibe el mensaje y es presentado al usuario máximo 1,5s.
 ***
 ## Seguridad
 * Fuente: Usuario
