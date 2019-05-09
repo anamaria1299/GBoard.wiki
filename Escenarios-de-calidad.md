@@ -31,25 +31,9 @@
 * Respuesta: Se da acceso a la pagina principal de la aplicación sin ninguna cuenta iniciada.
 * Métrica de respuesta:Tiempo en el que se recibe el mensaje y es presentado al usuario máximo 1,5s.
 ***
-
-## Usabilidad
-### _Facilidad de aprendizaje_
-* Fuente: Usuario 
-* Estímulo: Usar y entender la aplicación
-* Entorno: Aplicación finalizada
-* Respuesta: La aplicación presentará un diseño simple y fácil de usar
-* Métrica de respuesta: El usuario debe aprender a usar la aplicación en el menor tiempo posible
-### _Atractividad_
-* Fuente:Navegador
-* Estímulo: Visualización de la aplicación
-* Entorno: Aplicación finalizada
-* Respuesta: La aplicación presentará un diseño simple y atractivo para el usuario
-* Métrica de respuesta: La aplicación debe ser agradable para el usuari
-***
-## Portabilidad
-### _Adaptabilidad_
-* Fuente: Equipo electrónico
-* Estímulo: Acceso a la aplicación
-* Entorno: Aplicación finalizada
-* Respuesta: Se visualiza la aplicación desde diferentes navegadores y desde diferentes dispositivos electrónicos
-* Métrica de respuesta: Debe estar probado en los diferentes navegadores y dispositivos.
+## Seguridad
+* Fuente: Usuario
+* Estímulo: Intentar acceder por una URL a una sala especifica.
+* Entorno: Aplicación finalizada.
+* Respuesta: Se le presenta al usuario una pagina acorde al nivel de autorización que posee en ese momento.
+* Métrica de respuesta: Se le debe permitir o denegar el acceso al usuario según corresponda.
