@@ -1,3 +1,10 @@
+# SPRING 3
+
+# Tablero
+Usamos una libreria que nos permitiera manipular el canvas [Fabric.js](http://fabricjs.com)
+![](https://s3.gifyu.com/images/201905180408252.gif)
+
+# SPRING 1
 # Tablero
 El tablero que usamos en este proyecto fue tomado de [DrawerJS](https://www.drawerjs.com/), no obstante vamos a realizar unas pruebas sobre este para comprobar sus funcionalidades
 ### Dibujo libre
