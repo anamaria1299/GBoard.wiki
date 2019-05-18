@@ -6,6 +6,14 @@ Usamos una libreria que nos permitiera manipular el canvas [Fabric.js](http://fa
 ### Escribir texto en el tablero
 ![201905180410402](https://user-images.githubusercontent.com/13685178/57968222-31f2dd80-792d-11e9-8179-68779dea98b1.gif)
 
+### Dibujo libre
+https://s3.gifyu.com/images/201905180405582.gif
+
+### Dibujo de figuras
+https://s3.gifyu.com/images/201905180408252e3ff70e2aefc1299.gif
+
+### Guardar y cargar
+https://s3.gifyu.com/images/201905180411282.gif
 
 # Chat
 ![201905180412522](https://user-images.githubusercontent.com/13685178/57968221-31f2dd80-792d-11e9-90f6-b02dda6b2fa8.gif)
@@ -13,6 +21,7 @@ Usamos una libreria que nos permitiera manipular el canvas [Fabric.js](http://fa
 # Seguridad
 ### Login seguro
 ![phpBbtekb](https://user-images.githubusercontent.com/13685178/57968220-31f2dd80-792d-11e9-9ecd-6346181a0eb9.gif)
+### Unirse a una sala seguro
 ![ezgif com-optimize (1)](https://user-images.githubusercontent.com/13685178/57970460-185e8f80-7947-11e9-9b4d-45acbed51164.gif)
 
 ### Acesso restringido a otros perfiles
