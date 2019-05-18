@@ -74,7 +74,7 @@
 * Respuesta: Se le presenta al usuario una pagina acorde al nivel de autorización que posee en ese momento.
 * Artefacto: modulo del usuario.
 * Métrica de respuesta: Se le debe permitir o denegar el acceso al usuario según corresponda.
-***
+
 ## Seguridad
 * Fuente: Usuario
 * Estímulo: Intentar acceder por una URL a un usuario escpecífico.
@@ -82,3 +82,4 @@
 * Respuesta: se presenta al usuario una página con el perfil que esta consultando, si este no es el dueño del perfil que se esta consultando, solo tendrá autorización para visualizar el perfil; pero si se encuentra en la sesión del perfil que le corresponde entonces podrá realizar modificaciones sobre este.
 * Artefacto: modulo del usuario.
 * Métrica de respuesta: Se le debe permitir o denegar el acceso al usuario según corresponda.
+***
