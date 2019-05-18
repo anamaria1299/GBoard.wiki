@@ -3,11 +3,23 @@
 # Tablero
 Usamos una libreria que nos permitiera manipular el canvas [Fabric.js](http://fabricjs.com)
 
-![phpBbtekb](https://user-images.githubusercontent.com/13685178/57968220-31f2dd80-792d-11e9-9ecd-6346181a0eb9.gif)
-![201905180412522](https://user-images.githubusercontent.com/13685178/57968221-31f2dd80-792d-11e9-90f6-b02dda6b2fa8.gif)
+### Escribir texto en el tablero
 ![201905180410402](https://user-images.githubusercontent.com/13685178/57968222-31f2dd80-792d-11e9-8179-68779dea98b1.gif)
-![201905180404362](https://user-images.githubusercontent.com/13685178/57968223-328b7400-792d-11e9-9314-a1e512e4d7b1.gif)
+
+
+# Chat
+![201905180412522](https://user-images.githubusercontent.com/13685178/57968221-31f2dd80-792d-11e9-90f6-b02dda6b2fa8.gif)
+
+# Seguridad
+### Login seguro
+![phpBbtekb](https://user-images.githubusercontent.com/13685178/57968220-31f2dd80-792d-11e9-9ecd-6346181a0eb9.gif)
+
+### Acesso restringido a otros perfiles
 ![201905180402252](https://user-images.githubusercontent.com/13685178/57968224-328b7400-792d-11e9-8190-6096d6a4232c.gif)
+
+
+# Control de errores
+![201905180404362](https://user-images.githubusercontent.com/13685178/57968223-328b7400-792d-11e9-9314-a1e512e4d7b1.gif)
 ![201905180224332](https://user-images.githubusercontent.com/13685178/57968225-33240a80-792d-11e9-9caf-037ca750ed63.gif)
 
 
