@@ -13,6 +13,7 @@ Usamos una libreria que nos permitiera manipular el canvas [Fabric.js](http://fa
 # Seguridad
 ### Login seguro
 ![phpBbtekb](https://user-images.githubusercontent.com/13685178/57968220-31f2dd80-792d-11e9-9ecd-6346181a0eb9.gif)
+![ezgif com-optimize (1)](https://user-images.githubusercontent.com/13685178/57970460-185e8f80-7947-11e9-9b4d-45acbed51164.gif)
 
 ### Acesso restringido a otros perfiles
 ![201905180402252](https://user-images.githubusercontent.com/13685178/57968224-328b7400-792d-11e9-8190-6096d6a4232c.gif)
@@ -21,6 +22,8 @@ Usamos una libreria que nos permitiera manipular el canvas [Fabric.js](http://fa
 # Control de errores
 ![201905180404362](https://user-images.githubusercontent.com/13685178/57968223-328b7400-792d-11e9-9314-a1e512e4d7b1.gif)
 ![201905180224332](https://user-images.githubusercontent.com/13685178/57968225-33240a80-792d-11e9-9caf-037ca750ed63.gif)
+![ezgif com-optimize](https://user-images.githubusercontent.com/13685178/57970205-2c54c200-7944-11e9-9d69-7f51dad7aa40.gif)
+
 
 
 # SPRING 1
