@@ -20,7 +20,7 @@ Como nos podemos dar cuenta la utilidad de este tablero no necesariamente son la
 ## Arquitectura y modelos de la aplicación
 
 #### Modelo Base de Datos
-![](https://github.com/anamaria1299/GBoard/blob/master/DataBaseModel.PNG) 
+![](https://github.com/anamaria1299/GBoard/blob/master/DBModel.PNG) 
 
 #### Modelo de componentes
 ![](https://github.com/anamaria1299/GBoard/blob/master/Components.PNG)
